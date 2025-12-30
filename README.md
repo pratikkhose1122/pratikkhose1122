@@ -38,6 +38,5 @@ Native Android music player using Kotlin & Jetpack Compose
 
 ## 📫 Connect With Me
 - 📧 Email: pratikkhose1122@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/pratik-khose
-
+- 💼 LinkedIn: https://www.linkedin.com/in/pratik-khose-ab441937b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 ⭐ If you like my work, consider giving a star!
